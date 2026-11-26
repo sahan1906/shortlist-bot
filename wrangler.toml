@@ -6,7 +6,7 @@ compatibility_date = "2026-03-01"
 [[d1_databases]]
 binding = "DB"
 database_name = "shortlist-studio-db"
-database_id = "16d8be9e-3eec-4ef1-a6bc-ebc720d44517"
+database_id = "d9df370b-5efb-4557-9cc1-a36f6914e1bb"
 
 # Free Cloudflare Workers AI (10,000 Neurons/day free — no external API key needed!)
 [ai]
